@@ -1,6 +1,6 @@
 # Lab 01
 
-Dự án thực hành môn Xử lý ảnh và thị giác máy tính bằng Python và OpenCV, tập trung vào các thao tác cơ bản: đọc/ghi ảnh, chuyển đổi không gian màu, cắt và đổi kích thước ảnh, vẽ hình và thêm chữ lên ảnh. Mã nguồn nằm trong `src/lab1.py`, ảnh gốc đặt trong `data/` và các kết quả được lưu vào `outputs/`.
+Dự án thực hành môn Xử lý ảnh và thị giác máy tính bằng Python và OpenCV, tập trung vào các thao tác cơ bản: đọc/ghi ảnh, chuyển đổi không gian màu, cắt và đổi kích thước ảnh, vẽ hình và thêm chữ lên ảnh. Mã nguồn nằm trong `src/lab1.py` (chạy bằng cửa sổ OpenCV) và notebook `image_processing_lab1.ipynb` (chạy trong Jupyter/Colab, đã có sẵn kết quả), ảnh gốc đặt trong `data/` và các kết quả được lưu vào `outputs/`.
 
 ## Mục tiêu
 
@@ -53,6 +53,7 @@ Lab01/
 │   ├── crop.png
 │   ├── resize.png
 │   └── ve_hinh.png
+├── image_processing_lab1.ipynb
 ├── src/
 │   └── lab1.py
 ├── requirements.txt
@@ -115,6 +116,10 @@ Các kết quả xử lý được lưu trong thư mục `outputs/`:
 | `crop.png` | Vùng ảnh được cắt (300x300). |
 | `resize.png` | Ảnh sau khi đổi kích thước về 300x300. |
 | `ve_hinh.png` | Ảnh sau khi vẽ đường thẳng, hình chữ nhật, hình tròn và chèn chữ. |
+
+## Chạy notebook
+
+Mở `image_processing_lab1.ipynb` bằng Jupyter hoặc VS Code rồi chạy lần lượt các ô. Notebook hiển thị ảnh bằng matplotlib nên không cần cửa sổ đồ họa của OpenCV. Cần cài thêm `matplotlib` và `ipykernel`.
 
 ## Ghi chú
 
